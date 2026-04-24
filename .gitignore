@@ -1,0 +1,26 @@
+# 🧪 Entorno virtual
+venv/
+.env/
+
+# 🐍 Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 📦 Dependencias
+*.egg-info/
+dist/
+build/
+
+# 📂 Documentos subidos
+docs/
+
+# 🔐 Variables de entorno
+.env
+.env.local
+
+# ⚛️ Frontend (Next.js) (Segunda Etapa)
+# node_modules/
+# .next/
+# out/
