@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+gunicorn                          # process manager para producción (equivalente a PM2 en Node)
+llama-index
+llama-index-llms-ollama
+llama-index-embeddings-huggingface
+llama-index-embeddings-ollama
+llama-index-vector-stores-chroma
+chromadb
+pypdf
+python-multipart

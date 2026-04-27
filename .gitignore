@@ -13,8 +13,10 @@ __pycache__/
 dist/
 build/
 
-# 📂 Documentos subidos
-docs/
+# 📂 Documentos subidos y datos generados del backend
+backend/docs/
+backend/cache/
+backend/chroma_db/
 
 # 🔐 Variables de entorno
 .env
